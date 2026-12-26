@@ -1,5 +1,7 @@
 # Aarush Rawal
 
+[Personal website](https://aaruxhhh.github.io/)
+
 I’m Aarush Rawal, a student based in Noida, India. I build software projects and explore electronics and how physical systems work.
 
 ## Projects
